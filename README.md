@@ -47,7 +47,11 @@ What started as a news blog became, step by step, a company that builds products
 
 ## 🧰 Stack
 
-PHP · JavaScript · HTML/CSS · Python · Flutter (Dart) · Android (Java) · MySQL · SQLite · Access + VBA · Power BI
+**AI:** LLM integration · NLP · Python · TensorFlow / Keras · PyTorch · scikit-learn · Hugging Face<br>
+**Security:** Multi-tenant data isolation · Role-based access · Daily backups · Ownership verification & escrow<br>
+**Web:** PHP · JavaScript · HTML/CSS<br>
+**Mobile & Desktop:** Flutter (Dart) · Android (Java) · Access + VBA<br>
+**Data:** MySQL · SQLite · Power BI
 
 ---
 
