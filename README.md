@@ -28,7 +28,7 @@ What started as a news blog became, step by step, a company that builds products
 | **[Oscar Plus](https://oscariq.com/)** | Cloud SaaS for sales, invoicing, inventory and customer accounts. Multi-tenant, Arabic-first, works on web, Android and iPhone. |
 | **[Bahith](https://bahith.si/)** | AI-powered Arabic academic writing assistant: research planning, structure, drafting support and references. |
 | **[NitaqiQ](https://nitaqiq.com/)** | Iraqi domain-name marketplace with ownership verification and escrow between buyer and seller. |
-| **[Durr](https://www.durr.app/)** | Islamic app: supplications, ziyarat, fatwas, sermons, a visitors' guide and missing-person reporting. Content is curated manually from trusted sources. |
+| **[Durr](https://www.durr.app/)** | Islamic app: supplications, ziyarat, fatwas, sermons and a visitors' guide. Content is curated manually from trusted sources. |
 | **[Oscar Store](https://www.oscarstore.net/)** | Digital services store (2020 – present). |
 | **[Dollar Rate](https://play.google.com/store/apps/details?id=com.oscartech.sardolaar)** | Android app for the US dollar exchange rate (2017 – 2025). |
 | **[Traffic Services](https://play.google.com/store/apps/details?id=com.oscartech.khadmatmror2)** | Android app for traffic services (2017 – 2025). |
